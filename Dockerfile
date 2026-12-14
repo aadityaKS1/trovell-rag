@@ -63,8 +63,7 @@ USER trovell
 # volume as the queue for the same reason.
 ENV JOB_DB_PATH=/data/jobs.db \
     TROVELL_DATA_DIR=/data \
-    OLLAMA_BASE_URL=http://host.docker.internal:11434 \
-    QDRANT_HOST=qdrant
+    EMBED_BASE_URL=http://host.docker.internal:11434
 
 VOLUME ["/data"]
 EXPOSE 8000
